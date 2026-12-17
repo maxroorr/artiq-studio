@@ -28,12 +28,12 @@ cdfa3a15ba4c8620cb3952a1ff1c8a8deb3fff200b95a28fd71ecab6385e2d7a  Artiq-PDF-1.3.
 d53b4a65a9db4f0a8c93904c5a0f79fc88b185bc42ab5dc3750252754543e526  Artiq-Photo-1.3.0-Windows-Setup.exe
 862382dbb9d2acfd5f1adc26774b2d30f29a43438da1f80316c7ae31a3d04c9c  Artiq-Sheets-1.3.0-Windows-Portable.zip
 5f5bee4782f746f39cca42009adc9c8a5e9fab8345ba63336e85a7774c809cb8  Artiq-Sheets-1.3.0-Windows-Setup.exe
-721a81e2042fa62f4673886f4c4ce0bd16f8da4bd0a2934735b777849cd0dde6  Artiq-Slides-1.3.0-Windows-Portable.zip
-f148a1f7e14a054a21bdc28fcfa5b503868bb774bbabb278dbb886be0748bf67  Artiq-Slides-1.3.0-Windows-Setup.exe
+c546699a2c4f6dbde22d729e9fac39242b8bce0bd07863994d4f9a10e743a688  Artiq-Slides-1.3.0-Windows-Portable.zip
+8e0fc83ea830c8aa4cb5f6ed81dece2cd08ae1d4fabb1145fed08fc204d47573  Artiq-Slides-1.3.0-Windows-Setup.exe
 ccf2b5a5b8adc7ec2ec9434f92872c9c5e95cbfb442b3af911453536cf0849e7  Artiq-Sound-1.3.0-Windows-Portable.zip
 98de9f2563047e01272f2287170d4ada35904cac7861b0c44514da36221d549f  Artiq-Sound-1.3.0-Windows-Setup.exe
-3b5bd6854b3ea76f2d2a7bc0dd5c208ffbd6770d2a19b762b0710eaa2891ad7e  Artiq-Studio-1.3.0-Windows-Portable.zip
-626fe3c5208f08885784f34266be9609f401d695005e05ce9863daecf6c568f7  Artiq-Studio-1.3.0-Windows-Setup.exe
+8bb476f5f520e799a5c8615edf8b957b87b7329eb3152ff80709cb337292cf5a  Artiq-Studio-1.3.0-Windows-Portable.zip
+b21541951188f1b187d2d30a522cd983ba9b04de8d5b5bc3abae76088ddfcc8f  Artiq-Studio-1.3.0-Windows-Setup.exe
 afc77feed4f51fe2a93387f734c52cbc4bdfafe7fdeab8f7991434985534de1c  Artiq-Texture-1.3.0-Windows-Portable.zip
 ef7ddd06d036615584ad6fe4f75ced8c5c9b6e9c0d57299932f5a8f075057f0b  Artiq-Texture-1.3.0-Windows-Setup.exe
 d8acbb3b4bbc974b132d985cbf9c24cf9390128f96207a25f284ed15953664f8  Artiq-Vector-1.3.0-Windows-Portable.zip
